@@ -122,28 +122,62 @@
 
 <h2>👥 Team</h2>
 
-<p align="center">
-    <a href="https://github.com/AugustinPif">
-        <img src="https://github.com/AugustinPif.png" width="70" alt="Augustin Piffeteau" /><br />
-    </a>
-    <strong>Augustin Piffeteau</strong><br />
-    <sub>@AugustinPif</sub><br><br>
-    <a href="https://github.com/Aeliondw">
-        <img src="https://github.com/Aeliondw.png" width="70" alt="Caroline Boilly" /><br />
-    </a>
-    <strong>Caroline Boilly</strong><br />
-    <sub>@Aeliondw</sub><br><br>
-    <a href="https://github.com/DarkWhige">
-        <img src="https://github.com/DarkWhige.png" width="70" alt="Clément Duboille" /><br />
-    </a>
-    <strong>Clément Duboille</strong><br />
-    <sub>@DarkWhige</sub><br><br>
-    <a href="https://github.com/EnzoDIWLK">
-        <img src="https://github.com/EnzoDIWLK.png" width="70" alt="Enzo Dziewulski" /><br />
-    </a>
-    <strong>Enzo Dziewulski</strong><br />
-    <sub>@EnzoDIWLK</sub>
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/AugustinPif">
+        <img
+          src="https://github.com/AugustinPif.png"
+          width="80"
+          alt="Augustin Piffeteau"
+        />
+        <br />
+      </a>
+        <strong>Augustin Piffeteau</strong>
+        <br />
+        <sub>@AugustinPif</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Aeliondw">
+        <img
+          src="https://github.com/Aeliondw.png"
+          width="80"
+          alt="Caroline Boilly"
+        />
+      </a>
+        <br />
+        <strong>Caroline Boilly</strong>
+        <br />
+        <sub>@Aeliondw</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/DarkWhige">
+        <img
+          src="https://github.com/DarkWhige.png"
+          width="80"
+          alt="Clément Duboille"
+        />
+      </a>
+        <br />
+        <strong>Clément Duboille</strong>
+        <br />
+        <sub>@DarkWhige</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/EnzoDIWLK">
+        <img
+          src="https://github.com/EnzoDIWLK.png"
+          width="80"
+          alt="Enzo Dziewulski"
+        />
+      </a>
+        <br />
+        <strong>Enzo Dziewulski</strong>
+        <br />
+        <sub>@EnzoDIWLK</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
