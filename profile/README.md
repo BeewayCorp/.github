@@ -125,19 +125,6 @@
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/AugustinPif">
-        <img
-          src="https://github.com/AugustinPif.png"
-          width="80"
-          alt="Augustin Piffeteau"
-        />
-        <br />
-      </a>
-        <strong>Augustin Piffeteau</strong>
-        <br />
-        <sub>@AugustinPif</sub>
-    </td>
-    <td align="center">
       <a href="https://github.com/Aeliondw">
         <img
           src="https://github.com/Aeliondw.png"
